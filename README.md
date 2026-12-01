@@ -327,6 +327,15 @@
         <sub><b>383 words</b></sub>
       </td>
 <td align="center" valign="top">
+        <a href="https://crowdin.com/profile/FarenTrue"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/18006383/medium/fbcbca82e19e439b55117c69fbcbb0bb.png" />
+          <br />
+          <sub><b>Александр</b></sub>
+          <br />
+          <sub><b>(FarenTrue)</b></sub></a>
+        <br />
+        <sub><b>344 words</b></sub>
+      </td>
+<td align="center" valign="top">
         <a href="https://crowdin.com/profile/ayzer."><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17829863/medium/471ca4cffe626f0fe5c8a2cf8efbc086.png" />
           <br />
           <sub><b>ayzer.</b></sub></a>
@@ -340,6 +349,8 @@
         <br />
         <sub><b>284 words</b></sub>
       </td>
+</tr>
+<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/Syks"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/15430690/medium/37828ce414bcd9335e2bcaa86c014930.jpeg" />
           <br />
@@ -349,8 +360,6 @@
         <br />
         <sub><b>275 words</b></sub>
       </td>
-</tr>
-<tr>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/nuuh2_0"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17830683/medium/c50d392dcc1334d8612fb7e53d81ed19_default.png" />
           <br />
@@ -364,15 +373,6 @@
           <sub><b>Alchar1</b></sub></a>
         <br />
         <sub><b>261 words</b></sub>
-      </td>
-<td align="center" valign="top">
-        <a href="https://crowdin.com/profile/FarenTrue"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/18006383/medium/fbcbca82e19e439b55117c69fbcbb0bb.png" />
-          <br />
-          <sub><b>Александр</b></sub>
-          <br />
-          <sub><b>(FarenTrue)</b></sub></a>
-        <br />
-        <sub><b>249 words</b></sub>
       </td>
 <td align="center" valign="top">
         <a href="https://crowdin.com/profile/NKVDshni"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17283930/medium/b6f99536a90f590e689101c777aa3e48.jpg" />
