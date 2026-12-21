@@ -412,13 +412,13 @@
 <table>
 <tr>
 <td align="center" valign="top">
-        <a href="https://crowdin.com/profile/gustawj21"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17808885/medium/41a38de3530925ca564594a43378a165.jpeg" />
+        <a href="https://crowdin.com/profile/watercan8590"><img alt="logo" style="width: 50px" src="https://crowdin-static.cf-downloads.crowdin.com/avatar/17992339/medium/7f093bf71d53bfa18539bd8335aec68c.png" />
           <br />
-          <sub><b>Gustaw</b></sub>
+          <sub><b>Wa Ter</b></sub>
           <br />
-          <sub><b>(gustawj21)</b></sub></a>
+          <sub><b>(watercan8590)</b></sub></a>
         <br />
-        <sub><b>168 words</b></sub>
+        <sub><b>202 words</b></sub>
       </td>
 </tr>
 </table>
